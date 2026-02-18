@@ -18,10 +18,10 @@ This repository includes code for reproducing the datasets and output in our pap
 The dataset compiles state-level nursing home staffing mandate policies from 2010–2023, including mandate timing and required staffing levels by staff type, and categorizes states based on mandate adoption or update status. Please cite this repository before use.
   
 
-## Steps of recreating the analytic dataset
+## Steps of recreating the analytic dataset and analysis output
 
 1. Download the required data files
 
 2. Modify the file paths to the data files
 
-3. Run the SAS code in each code folder (The recommended SAS version is 9.4).
+3. Run the code in each code folder (The authors use SAS version 9.4 and Stata version 18).
