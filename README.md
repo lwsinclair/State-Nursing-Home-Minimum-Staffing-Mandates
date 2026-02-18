@@ -13,6 +13,8 @@ This repository includes code for reproducing the datasets and output in our pap
   
 * [Staffing Data Submission Payroll Based Journal (PBJ)](https://www.cms.gov/medicare/quality/nursing-home-improvement/staffing-data-submission)
 
+* [State nursing home staffing mandate policies](https://github.com/rwerner-upenn/State-Nursing-Home-Minimum-Staffing-Mandates/blob/main/HPRD_state_mandate.xlsx)
+The dataset compiles state-level nursing home staffing mandate policies from 2010–2023, including mandate timing and required staffing levels by staff type, and categorizes states based on mandate adoption or update status. Please cite this repository before use.
   
 
 ## Steps of recreating the analytic dataset
