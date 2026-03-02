@@ -6,7 +6,6 @@ This repository includes code for reproducing the datasets and output in our pap
 https://www.healthaffairs.org/doi/full/10.1377/hlthaff.2025.01223
 
 **Citation:**
-
 State Nursing Home Minimum Staffing Mandates: Increased Staff Levels, Minimal Impact On Finances And Closures, 2010–23
 Rachel M. Werner, Xinwei Chen, Norma B. Coe, and Andrew R. Olenski
 Health Affairs 2026 45:3, 269-277
