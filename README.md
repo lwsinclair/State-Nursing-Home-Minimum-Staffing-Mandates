@@ -1,10 +1,13 @@
 # State-Nursing-Home-Minimum-Staffing-Mandates
 This repository includes code for reproducing the datasets and output in our paper on state nursing home minimum staffing mandates.
 
-***Please find the article using link:
+**Please find the article using link:**
+https://www.healthaffairs.org/doi/full/10.1377/hlthaff.2025.01223
 
-
-Citation: 
+**Citation:**
+State Nursing Home Minimum Staffing Mandates: Increased Staff Levels, Minimal Impact On Finances And Closures, 2010–23
+Rachel M. Werner, Xinwei Chen, Norma B. Coe, and Andrew R. Olenski
+Health Affairs 2026 45:3, 269-277
 
 ## Data sources
 
