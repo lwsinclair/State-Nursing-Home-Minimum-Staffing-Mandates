@@ -1,0 +1,41 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA jc_nh_denom
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote jc_nh_denom (8 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA jc_pos_char
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote jc_pos_char (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table nh_denom_characteristics_2b created.
+NOTE: PROC SQL statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: DATA nh_denom_characteristics_2c
+
+
+NOTE: Read 8 rows from nh_denom_characteristics_2b.
+NOTE: Wrote nh_denom_characteristics_2c (8 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=nh_denom_characteristics_2c
+
+NOTE: PROC PRINT completed: 8 observations printed, 8 variables

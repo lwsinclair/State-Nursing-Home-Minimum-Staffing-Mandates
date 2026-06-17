@@ -1,0 +1,17 @@
+
+  Obs        STATE  MANDATE_CATEGORY  effective_dt  effective_year  effective_quarter  effective_qtr
+-----  -----------  ----------------  ------------  --------------  -----------------  -------------
+    1  Alabama                     1    .                        .                  .              .
+    2  Alaska                      1    .                        .                  .              .
+    3  Arizona                     2    01/01/2014            2014                  1             17
+    4  Arkansas                    3    07/01/2019            2019                  3             39
+    5  California                  4    01/01/2010            2010                  1              1
+    6  Colorado                    2    08/15/2021            2021                  3             47
+    7  Connecticut                 3    01/01/2016            2016                  1             25
+    8  Delaware                    2    06/30/2022            2022                  2             50
+    9  Florida                     4    01/01/2010            2010                  1              1
+   10  Georgia                     1    .                        .                  .              .
+   11  Hawaii                      2    03/01/2018            2018                  1             33
+   12  Idaho                       1    .                        .                  .              .
+   13  Illinois                    3    01/01/2020            2020                  1             41
+

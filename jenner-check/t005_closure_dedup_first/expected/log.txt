@@ -1,0 +1,31 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA pos_termination_after2010
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote pos_termination_after2010 (12 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table pos_termination_after2010 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA pos_termination_after2010_dedup
+
+
+NOTE: Read 11 rows from pos_termination_after2010.
+NOTE: Wrote pos_termination_after2010_dedup (8 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_termination_year_prvdr_ctgry_cd.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=pos_termination_after2010_dedup
+
+NOTE: PROC PRINT completed: 8 observations printed, 7 variables

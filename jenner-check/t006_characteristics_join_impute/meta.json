@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_characteristics_join_impute",
+  "source_file": "3_summary_stats/2_summarize_nh_characteristics.sas",
+  "source_blob_sha": "fb4c7b92557b713b7901b20c15147e98523ab933",
+  "source_commit": "3e5d4505cef35eda27b13b7e8164801b66796f68",
+  "tier": "mock_data",
+  "notes": "Author's NH-characteristics merge + POS imputation: PROC SQL left join of the denominator table with POS characteristics (CASE expression deriving the mandate adoption flag from mandate_category), a PROC MEANS missing-value audit, then the DATA step replacing missing totbeds_num/part_of_a_chain/profit_yn/hospital_based_ltc with the POS value, and a post-imputation PROC MEANS confirming N Miss drops to 0. Two source tables built inline with DATALINES (8 NHs; several with missing characteristics) so the imputation actually fires. Datasets named jc_nh_denom/jc_pos_char for bundle isolation."
+}

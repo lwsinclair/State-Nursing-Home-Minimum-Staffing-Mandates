@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-17T08:05:00Z",
+  "_captured_run_id": "r_019ed4a197b97482a44be278df4031b9",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 13 rows from DATALINES.",
+    "NOTE: Wrote state_hprd_status_updated (13 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 13 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

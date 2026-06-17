@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_hprd_mandate_dateclean",
+  "source_file": "1_data_processing/4_prep_HPRD_mandate.sas",
+  "source_blob_sha": "5d71cc7b384afe72cea4bacf619aafa072392da0",
+  "source_commit": "3e5d4505cef35eda27b13b7e8164801b66796f68",
+  "tier": "mock_data",
+  "notes": "Author's %make_wide effective-date cleaning DATA step: branches on length(Effective_date)=4 (year-only -> mdy(1,1,year)) vs mmddyy10. parse, then derives effective_year/quarter and the study-period index effective_qtr=(year-2010)*4+qtr. The imported hprd table is built inline with DATALINES (13 states matching the real HPRD_state_mandate.xlsx column shape) so the bundle is self-contained; both date branches are exercised."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-17T08:06:00Z",
+  "_captured_run_id": "r_019ed4a280aa7b93a511a27445e14965",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote pbj_converted (8 rows, 12 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 12 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_pbj_hprd_array",
+  "source_file": "1_data_processing/6_prep_PBJ.sas",
+  "source_blob_sha": "15660be198946c49f4dbd69edc453d871c23b4ca",
+  "source_commit": "3e5d4505cef35eda27b13b7e8164801b66796f68",
+  "tier": "mock_data",
+  "notes": "Author's %convert_pbj hours/HPRD derivation: sum-of-input RN/LPN/CNA hours, array hours[3]/hprd[3] with do i=1 to 3 hprd(i)=hours(i)/mdscensus, total_hprd/total_hours, pbj_zero_denom flag. Input built inline with DATALINES (8 facilities incl. one zero-census row to exercise the pbj_zero_denom branch); hrs_* are character so the author's input(...,best32.) conversions run. Macro %do-loop unrolled to one quarter."
+}

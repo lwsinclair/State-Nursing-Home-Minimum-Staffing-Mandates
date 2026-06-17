@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-17T08:10:00Z",
+  "_captured_run_id": "r_019ed4a5e8297031aee962fbc6902f21",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote jc_nh_denom (8 rows, 10 columns).",
+    "NOTE: Table nh_denom_characteristics_2b created.",
+    "NOTE: Wrote nh_denom_characteristics_2c (8 rows, 15 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

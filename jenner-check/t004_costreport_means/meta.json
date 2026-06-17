@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_costreport_means",
+  "source_file": "1_data_processing/3_prep_cost_report_new.sas",
+  "source_blob_sha": "d8a86e7e518c6e697135cf1607f734af7b7d4b48",
+  "source_commit": "3e5d4505cef35eda27b13b7e8164801b66796f68",
+  "tier": "mock_data",
+  "notes": "Author's HCRIS cost-report derivation: rename pn->ccnnum, restrict to 2000-2023, derive total_fte_per_bed = sum(6 FTE measures)/beds_total_wtd and exp_labor = sum(6 expense measures), then PROC MEANS n nmiss mean min p5 p10 max on total_fte_per_bed/exp_labor/exp_capital, plus PROC FREQ on year. Input built inline with DATALINES (24 facility-year rows over 6 years) with the column shape the script reads. Trailing PROC UNIVARIATE histograms (external dataset + ODS) omitted."
+}

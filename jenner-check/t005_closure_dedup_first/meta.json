@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_closure_dedup_first",
+  "source_file": "1_data_processing/1_prep_POS.sas",
+  "source_blob_sha": "5d71cc7b384afe72cea4bacf619aafa072392da0",
+  "source_commit": "3e5d4505cef35eda27b13b7e8164801b66796f68",
+  "tier": "mock_data",
+  "notes": "Author's POS termination dedup (%get_termination): PROC SQL DISTINCT + order by prvdr_num/termination_date desc, then DATA step by prvdr_num descending termination_date with if first.prvdr_num to keep the latest termination per CCN, plus the verification PROC FREQ crosstab. Input built inline with DATALINES (12 rows; several CCNs carry multiple termination dates/exact dups) so both the DISTINCT and the first. selection are exercised."
+}

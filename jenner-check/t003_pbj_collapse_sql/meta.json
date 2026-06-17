@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_pbj_collapse_sql",
+  "source_file": "1_data_processing/6_prep_PBJ.sas",
+  "source_blob_sha": "15660be198946c49f4dbd69edc453d871c23b4ca",
+  "source_commit": "3e5d4505cef35eda27b13b7e8164801b66796f68",
+  "tier": "mock_data",
+  "notes": "Author's %collapse_pbj PROC SQL: collapses daily/sub-period PBJ rows to provider-quarter level via AVG of hours/HPRD measures, parses year/qtr from CY_Qtr with input(substr(...)), and counts distinct providers. Input built inline with DATALINES (8 rows over 3 providers x 2 quarters) so the aggregation has duplicates to collapse. GROUP BY uses the underlying provnum/CY_Qtr columns (SAS-documented portable form) rather than the ccn select-list alias."
+}
